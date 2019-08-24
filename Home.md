@@ -128,22 +128,26 @@ Once installation is done, you can see the CLI, where you can run commands.
 
 Open command prompt and run the command npm -g install ionic@3 
 
-
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/30.png)
 
 You can see the packages imported to your local.
 
-**# ANDROID STUDIO**
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/32.png)
 
+**# ANDROID STUDIO**
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/34.png)
 
 Download the Android Sudio Version which is compatible for your OS.
 
-
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/35.png)
 
 Install the Application and create a workspace.
 
-
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/36.png)
 
 After Installation, this is where we needs to develop an application
+
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/37.png)
 
 
 
