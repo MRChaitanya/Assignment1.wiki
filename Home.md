@@ -38,19 +38,19 @@ Just Check the git version you are using by running the command git –version.
 
 You can get Zenhub Extension to your chrome. Go to chrome add-on’s and search for Zenhub.
 
-(![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/14.png))
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/14.png)
 
 Install Zenhub for github  and open it.
 
-(![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/15.png)))
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/15.png)
 
 It will redirect you to Github login page.
 
-(![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/16.png)))
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/16.png)
 
 Then you can login with your github account and there we can use zenhub integrated with github.
 
-(![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/17.png)))
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/17.png)
 
 This is the Zenhub integrated with github.
 
@@ -60,15 +60,14 @@ This is the Zenhub integrated with github.
 
 
 Browse through https://www.creately.com and signup for online account using your email address. 
-(![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/9.png)))
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/9.png)
 
 Once you receive confirmation mail to the email provided. You can login to your account and see the home screen as below.
 
-(![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/10.png)))
-
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/10.png)
 By clicking on the new document, you can see the below screen, which is used to create use case diagram.
 
-(![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/12.png)))
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/12.png)
 
 **# WEBSTORM**
 
@@ -76,50 +75,52 @@ By clicking on the new document, you can see the below screen, which is used to 
 
 Download the web storm application that is compatible with your OS and sign up with email address after installing
 
-(![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/13.png)))
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/13.png)
 
 Open the desktop application and run it.
 
-(![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/18.png)))
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/18.png)
 
 After installing, Setup the destination folder i.e for your workspace.
 
-(![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/19.png)))
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/19.png)
 
 You can browse the path as shown below if you already have an existing workspace.
 
-(![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/21.png)))
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/21.png)
 
 
 **# BRACKETS**
 
-(![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/22.png))))
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/22.png)
 
 Browse through https://www.brackets.io and Download brackets application.
 
-(![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/23.png))))
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/23.png)
 
 Choose the brackets destination folder.
 
-![]((![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/23.png))))
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/23.png)
 
 You can open the new editor , by clicking the file and selecting new
 
-(![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/24.png)))
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/24.png)
 
 **# Node JS**
 
-
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/26.png)
 
 Download node js desktop application compatible for your Operating System.
 
-
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/27.png)
 
 Choose the destination folder.(where to install)
 
-
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/27.png)
 
 Once installation is done, you can see the CLI, where you can run commands.
+
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/29.png)
 
 **# IONIC CLI**
 
