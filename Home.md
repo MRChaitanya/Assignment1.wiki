@@ -116,7 +116,7 @@ Download node js desktop application compatible for your Operating System.
 
 Choose the destination folder.(where to install)
 
-![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/27.png)
+![](https://github.com/MRChaitanya/Assignment1/blob/master/Screenshots/28.png)
 
 Once installation is done, you can see the CLI, where you can run commands.
 
